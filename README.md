@@ -7,4 +7,4 @@
 
 ## Practice Day xaritasi
 Day 1 = Mock 45, Day 2 = 44, Day 3 = 42, Day 4 = 41, Day 5 = 40, Day 6 = 39, Day 7 = 37, Day 8 = 36, Day 9 = 35, Day 10 = 34, Day 11 = 33, Day 12 = 32, Day 13 = 31, Day 14 = 30, Day 15 = 29, Day 16 = 28, Day 17 = 27, Day 18 = 26, Day 19 = 25. Day 20–30: "Yuklanmoqda…".
-Telegram token FAQAT Netlify Environment variables'da bo'lishi kerak (kodga yozilmaydi).
+Telegram token FAQAT Netlify Environment variables'da bo'lishi kerak (kodga yozilmaydi).ok
