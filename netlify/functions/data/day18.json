@@ -1,0 +1,147 @@
+{
+ "_mock": "26",
+ "day": 18,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "top",
+   "2": "silver",
+   "3": [
+    "12th January",
+    "12 January",
+    "January 12",
+    "January 12th",
+    "12 Jan",
+    "12th Jan"
+   ],
+   "4": "alarm",
+   "5": [
+    "10",
+    "ten"
+   ],
+   "6": "station",
+   "7": "sandwich",
+   "8": [
+    "180",
+    "one hundred eighty",
+    "one hundred and eighty"
+   ],
+   "9": "manager",
+   "10": "door",
+   "11": "B",
+   "12": "A",
+   "13": "C",
+   "14": "A",
+   "15": "H",
+   "16": "C",
+   "17": "F",
+   "18": "A",
+   "19": "D",
+   "20": "B",
+   "21": "C",
+   "22": "C",
+   "23": "A",
+   "24": "A",
+   "25": "B",
+   "26": "G",
+   "27": "B",
+   "28": "A",
+   "29": "D",
+   "30": "C",
+   "31": [
+    "14000",
+    "14,000",
+    "fourteen thousand"
+   ],
+   "32": "drying",
+   "33": "powder",
+   "34": "rice",
+   "35": "eye",
+   "36": "lights",
+   "37": "clothes",
+   "38": "cosmetics",
+   "39": "perfume",
+   "40": "carpets"
+  },
+  "multi": [
+   [
+    11,
+    12
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    29,
+    30
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "NOT GIVEN",
+   "2": "NOT GIVEN",
+   "3": "TRUE",
+   "4": "FALSE",
+   "5": "FALSE",
+   "6": "FALSE",
+   "7": "NOT GIVEN",
+   "8": "escapers",
+   "9": "genetics",
+   "10": "Okinawa",
+   "11": "exercise",
+   "12": "wealth",
+   "13": "Worms",
+   "14": "v",
+   "15": "ii",
+   "16": "iv",
+   "17": "viii",
+   "18": "i",
+   "19": "iii",
+   "20": "TRUE",
+   "21": "FALSE",
+   "22": "NOT GIVEN",
+   "23": "B",
+   "24": "A",
+   "25": "D",
+   "26": "C",
+   "27": "A",
+   "28": "C",
+   "29": "C",
+   "30": "A",
+   "31": "B",
+   "32": "NO",
+   "33": "YES",
+   "34": "NOT GIVEN",
+   "35": "YES",
+   "36": "B",
+   "37": "G",
+   "38": "A",
+   "39": "D",
+   "40": "E"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe graph below shows the production of three forest industry products in a European country, namely timber, pulp, and paper from 1980 to 2000.\nSummarize the information by selecting and reporting the main features, and make a comparison where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/gZTNYGq0/photo-2026-10-04-13-59-10.jpg"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome people work harder than other.\nWhy is this? Is this a positive or negative habit?\nWrite at least 250 words."
+  }
+ }
+}

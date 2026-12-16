@@ -1,0 +1,268 @@
+{
+ "_mock": "34",
+ "day": 10,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": [
+    "Southwest"
+   ],
+   "2": [
+    "double"
+   ],
+   "3": [
+    "office"
+   ],
+   "4": [
+    "lounge"
+   ],
+   "5": [
+    "A"
+   ],
+   "6": [
+    "B"
+   ],
+   "7": [
+    "B"
+   ],
+   "8": [
+    "Amyes"
+   ],
+   "9": [
+    "Thursday"
+   ],
+   "10": [
+    "3 hours"
+   ],
+   "11": [
+    "A"
+   ],
+   "12": [
+    "C"
+   ],
+   "13": [
+    "A"
+   ],
+   "14": [
+    "B"
+   ],
+   "15": [
+    "C"
+   ],
+   "16": [
+    "B"
+   ],
+   "17": [
+    "B"
+   ],
+   "18": [
+    "paper"
+   ],
+   "19": [
+    "package labels"
+   ],
+   "20": [
+    "two to ten"
+   ],
+   "21": [
+    "B"
+   ],
+   "22": [
+    "D"
+   ],
+   "23": [
+    "C"
+   ],
+   "24": [
+    "A"
+   ],
+   "25": [
+    "F"
+   ],
+   "26": [
+    "E"
+   ],
+   "27": [
+    "pink and yellow"
+   ],
+   "28": [
+    "subject"
+   ],
+   "29": [
+    "universities"
+   ],
+   "30": [
+    "blue folder"
+   ],
+   "31": [
+    "B"
+   ],
+   "32": [
+    "A"
+   ],
+   "33": [
+    "C"
+   ],
+   "34": [
+    "A"
+   ],
+   "35": [
+    "C"
+   ],
+   "36": [
+    "8"
+   ],
+   "37": [
+    "depth"
+   ],
+   "38": [
+    "fear"
+   ],
+   "39": [
+    "attack"
+   ],
+   "40": [
+    "migration patterns"
+   ]
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": [
+    "TOMBS"
+   ],
+   "2": [
+    "BOOK"
+   ],
+   "3": [
+    "MONKS"
+   ],
+   "4": [
+    "DUTCH"
+   ],
+   "5": [
+    "SMUGGLING"
+   ],
+   "6": [
+    "INDIA"
+   ],
+   "7": [
+    "CLIPPERS"
+   ],
+   "8": [
+    "FALSE"
+   ],
+   "9": [
+    "NOT GIVEN"
+   ],
+   "10": [
+    "FALSE"
+   ],
+   "11": [
+    "TRUE"
+   ],
+   "12": [
+    "TRUE"
+   ],
+   "13": [
+    "NOT GIVEN"
+   ],
+   "14": [
+    "striped"
+   ],
+   "15": [
+    "Australia"
+   ],
+   "16": [
+    "12 million years"
+   ],
+   "17": [
+    "Tasmania"
+   ],
+   "18": [
+    "Europeans"
+   ],
+   "19": [
+    "B"
+   ],
+   "20": [
+    "A"
+   ],
+   "21": [
+    "D"
+   ],
+   "22": [
+    "C"
+   ],
+   "23": [
+    "A"
+   ],
+   "24": [
+    "D"
+   ],
+   "25": [
+    "B"
+   ],
+   "26": [
+    "D"
+   ],
+   "27": [
+    "v"
+   ],
+   "28": [
+    "iv"
+   ],
+   "29": [
+    "vii"
+   ],
+   "30": [
+    "ii"
+   ],
+   "31": [
+    "viii"
+   ],
+   "32": [
+    "vi"
+   ],
+   "33": [
+    "iii"
+   ],
+   "34": [
+    "B"
+   ],
+   "35": [
+    "A"
+   ],
+   "36": [
+    "C"
+   ],
+   "37": [
+    "B"
+   ],
+   "38": [
+    "food"
+   ],
+   "39": [
+    "children"
+   ],
+   "40": [
+    "edible"
+   ]
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about \n20 minutes\n on this task.\nThe graph below describes the use of fixed telephone lines, mobile phones, and internet between 1994 and 2005 in China.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/hx1M8wWw/92ace576-4ba5-45d7-a00f-3d2dd65f342e.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about \n40 minutes\n on this task.\nSome people believe that it is the government’s responsibility to provide care and financial support for people after they retire, while others think that individuals should be responsible for saving money and taking care of themselves in retirement.\nDiscuss both views and give your own opinion.\nGive reasons for your answer and include relevant examples.\nWrite at least 250 words."
+  }
+ }
+}

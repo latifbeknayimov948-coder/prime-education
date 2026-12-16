@@ -1,0 +1,127 @@
+{
+ "_mock": "45",
+ "day": 1,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "65",
+   "2": "40",
+   "3": "photo",
+   "4": "Rosie",
+   "5": "Saturday",
+   "6": "discount",
+   "7": "museum",
+   "8": "box",
+   "9": "Ocean",
+   "10": "camp",
+   "11": "E",
+   "12": "B",
+   "13": "F",
+   "14": "C",
+   "15": "I",
+   "16": "D",
+   "17": "A",
+   "18": "H",
+   "19": "E",
+   "20": "B",
+   "21": "F",
+   "22": "A",
+   "23": "C",
+   "24": "D",
+   "25": "I",
+   "26": "G",
+   "27": "D",
+   "28": "E",
+   "29": "A",
+   "30": "C",
+   "31": "essays",
+   "32": "originality",
+   "33": "silence",
+   "34": "nature",
+   "35": "pioneer",
+   "36": "volcano",
+   "37": "friend",
+   "38": "thunder",
+   "39": "metal",
+   "40": "structure"
+  },
+  "multi": [
+   [
+    27,
+    28
+   ],
+   [
+    29,
+    30
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "TRUE",
+   "2": "FALSE",
+   "3": "NOT GIVEN",
+   "4": "FALSE",
+   "5": "NOT GIVEN",
+   "6": "TRUE",
+   "7": "80",
+   "8": "teeth",
+   "9": [
+    "seabirds",
+    "seabird"
+   ],
+   "10": "polynesian",
+   "11": "mainland",
+   "12": "common",
+   "13": [
+    "2500",
+    "2,500",
+    "2 500"
+   ],
+   "14": "striped",
+   "15": "australia",
+   "16": [
+    "12 million years",
+    "12 million"
+   ],
+   "17": "tasmania",
+   "18": "europeans",
+   "19": "B",
+   "20": "A",
+   "21": "D",
+   "22": "C",
+   "23": "A",
+   "24": "D",
+   "25": "B",
+   "26": "D",
+   "27": "v",
+   "28": "vii",
+   "29": "ix",
+   "30": "ii",
+   "31": "i",
+   "32": "x",
+   "33": "iv",
+   "34": "B",
+   "35": "B",
+   "36": "F",
+   "37": "G",
+   "38": "rope",
+   "39": "roots",
+   "40": "walking"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe graphs below show the average retirement age for men and women in 2004 and 2008 in six different countries.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/f992a42c87830c84"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nIn some countries, students pay their own college or university fees, while in others, the government pays these fees for them.\nDo you think the advantages of the government paying these fees outweigh the disadvantages?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

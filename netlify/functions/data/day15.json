@@ -1,0 +1,129 @@
+{
+ "_mock": "29",
+ "day": 15,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "Pargetter",
+   "2": "East",
+   "3": "library",
+   "4": [
+    "morning",
+    "mornings"
+   ],
+   "5": "postbox",
+   "6": "prices",
+   "7": "glass",
+   "8": "cooker",
+   "9": "week",
+   "10": "fence",
+   "11": "B",
+   "12": "B",
+   "13": "A",
+   "14": "A",
+   "15": "C",
+   "16": "trains",
+   "17": "dark",
+   "18": "games",
+   "19": "guided tour",
+   "20": [
+    "ladder",
+    "ladders"
+   ],
+   "21": "A",
+   "22": "E",
+   "23": "B",
+   "24": "C",
+   "25": "D",
+   "26": "F",
+   "27": "G",
+   "28": "B",
+   "29": "E",
+   "30": "C",
+   "31": "C",
+   "32": "B",
+   "33": "C",
+   "34": [
+    "metal",
+    "metals"
+   ],
+   "35": "space",
+   "36": "memory",
+   "37": "solar",
+   "38": "oil",
+   "39": "waste",
+   "40": "tests"
+  },
+  "multi": [
+   [
+    21,
+    22
+   ],
+   [
+    23,
+    24
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "TRUE",
+   "2": "TRUE",
+   "3": "NOT GIVEN",
+   "4": "NOT GIVEN",
+   "5": "FALSE",
+   "6": "surface",
+   "7": "weight loss",
+   "8": "name",
+   "9": "container",
+   "10": "behaviour",
+   "11": "focus groups",
+   "12": [
+    "surveys",
+    "simple surveys"
+   ],
+   "13": "instincts",
+   "14": "E",
+   "15": "D",
+   "16": "H",
+   "17": "F",
+   "18": "irrigation",
+   "19": "transport",
+   "20": "land",
+   "21": "nitrogen",
+   "22": "erosion",
+   "23": "C",
+   "24": "E",
+   "25": "D",
+   "26": "B",
+   "27": "v",
+   "28": "iii",
+   "29": "i",
+   "30": "iv",
+   "31": "vi",
+   "32": "E",
+   "33": "D",
+   "34": "C",
+   "35": "B",
+   "36": "C",
+   "37": "sub-arctic",
+   "38": "short duration",
+   "39": "predatory animals",
+   "40": "C"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe line graph below illustrates the proportion of mobile phone sales by three manufacturers (Motorola, Nokia and Sony Ericsson) between 1994 and 2004.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/bRNLp4NH/827877a1-8202-4813-aada-1f3fe5f7026e.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome experts say for road safety cyclists should pass a test before being allowed on public roads.\nTo what extent do you agree or disagree?\nWrite at least 250 words."
+  }
+ }
+}

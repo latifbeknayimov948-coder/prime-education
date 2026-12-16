@@ -1,0 +1,169 @@
+{
+ "_mock": "37",
+ "day": 7,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "C",
+   "2": "A",
+   "3": "B",
+   "4": "A",
+   "5": "B",
+   "6": "C",
+   "7": "C",
+   "8": "A",
+   "9": "Cotehele",
+   "10": "SH121LQ",
+   "11": [
+    "travelling",
+    "traveling"
+   ],
+   "12": "get good shoes",
+   "13": [
+    "wearing formal clothes",
+    "formal clothes"
+   ],
+   "14": [
+    "large office",
+    "a large office"
+   ],
+   "15": "good pay",
+   "16": "live nearby",
+   "17": "B",
+   "18": "C",
+   "19": "B",
+   "20": "A",
+   "21": "share ideas",
+   "22": [
+    "much deeper research",
+    "deeper research"
+   ],
+   "23": "mountain building",
+   "24": [
+    "17th May",
+    "17 May",
+    "May 17th",
+    "May 17"
+   ],
+   "25": [
+    "29th May",
+    "29 May",
+    "May 29th",
+    "May 29"
+   ],
+   "26": [
+    "30-40 minutes",
+    "30 to 40 minutes",
+    "30-40 mins"
+   ],
+   "27": [
+    "questions and discussion",
+    "question and discussion",
+    "questions discussion",
+    "question discussion",
+    "questions, discussion"
+   ],
+   "28": [
+    "journal",
+    "journals"
+   ],
+   "29": [
+    "internet",
+    "the internet"
+   ],
+   "30": "photocopies",
+   "31": "huge increase",
+   "32": "internal clock",
+   "33": [
+    "light and dark",
+    "light dark",
+    "light, dark"
+   ],
+   "34": "unsocial hours",
+   "35": [
+    "heart and stomach",
+    "heart stomach",
+    "heart, stomach"
+   ],
+   "36": "depression",
+   "37": "mental abilities",
+   "38": "performance",
+   "39": "family life",
+   "40": [
+    "peer group",
+    "peer groups"
+   ]
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": "FALSE",
+   "2": "TRUE",
+   "3": "NOT GIVEN",
+   "4": "FALSE",
+   "5": "NOT GIVEN",
+   "6": "TRUE",
+   "7": "SHIPPING COSTS",
+   "8": "EXPORT SECTOR",
+   "9": "60,000",
+   "10": "SOFTWOOD",
+   "11": "SUSTAINABILITY",
+   "12": "SCANDINAVIAN COUNTRIES",
+   "13": "WOOD SUBSTITUTES",
+   "14": "B",
+   "15": "A",
+   "16": "A",
+   "17": "C",
+   "18": "E",
+   "19": "C",
+   "20": "F",
+   "21": "D",
+   "22": "animals",
+   "23": "blood",
+   "24": "electricity",
+   "25": "weather",
+   "26": "fear",
+   "27": "A",
+   "28": "E",
+   "29": "sporting events",
+   "30": "scoreboards",
+   "31": [
+    "equal",
+    "equals"
+   ],
+   "32": "Rattlers",
+   "33": "cheating",
+   "34": "less tough",
+   "35": "food fights",
+   "36": "films",
+   "37": "common goal",
+   "38": "solving problems",
+   "39": "C",
+   "40": "E"
+  },
+  "multi": [
+   [
+    27,
+    28
+   ],
+   [
+    39,
+    40
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe diagram illustrates a life cycle of sea turtle.\nSummarise the important information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/bdc766ab00c81998"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nMoney is spent on space exploration. It would be better if they spent improving the life of humans on earth. Do you agree or disagree?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

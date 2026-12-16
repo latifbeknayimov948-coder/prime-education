@@ -1,0 +1,127 @@
+{
+ "_mock": "27",
+ "day": 17,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "R242",
+   "2": "89.99",
+   "3": "City Centre",
+   "4": "escaping steam",
+   "5": "Herbert Hewitt",
+   "6": "84 Park Road",
+   "7": [
+    "B0241DJ",
+    "B024 1DJ"
+   ],
+   "8": "April 2008",
+   "9": "refund",
+   "10": "once a month",
+   "11": "E",
+   "12": "A",
+   "13": "B",
+   "14": "D",
+   "15": "C",
+   "16": "bathroom",
+   "17": "food containers",
+   "18": "code",
+   "19": "basement",
+   "20": "11:30",
+   "21": "B",
+   "22": "C",
+   "23": "A",
+   "24": "B",
+   "25": [
+    "colour",
+    "color"
+   ],
+   "26": "cleaning products",
+   "27": "container",
+   "28": "materials",
+   "29": "image",
+   "30": [
+    "advertisement",
+    "advertising"
+   ],
+   "31": "less effort",
+   "32": "uncomfortable",
+   "33": "1860s",
+   "34": "connected",
+   "35": "smoother",
+   "36": "rubber wheels",
+   "37": "safer",
+   "38": "C",
+   "39": "D",
+   "40": "F"
+  },
+  "multi": [
+   [
+    23,
+    24
+   ],
+   [
+    38,
+    39,
+    40
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "Raindrops",
+   "2": "Stomach",
+   "3": "Pores",
+   "4": "Vacuum",
+   "5": "Frogs",
+   "6": "TRUE",
+   "7": "TRUE",
+   "8": "FALSE",
+   "9": "NOT GIVEN",
+   "10": "FALSE",
+   "11": "NOT GIVEN",
+   "12": "TRUE",
+   "13": "FALSE",
+   "14": "D",
+   "15": "C",
+   "16": "A",
+   "17": "NOT GIVEN",
+   "18": "YES",
+   "19": "NO",
+   "20": "YES",
+   "21": "YES",
+   "22": "C",
+   "23": "A",
+   "24": "F",
+   "25": "D",
+   "26": "E",
+   "27": "v",
+   "28": "iii",
+   "29": "i",
+   "30": "iv",
+   "31": "vi",
+   "32": "E",
+   "33": "D",
+   "34": "C",
+   "35": "B",
+   "36": "C",
+   "37": "sub-arctic",
+   "38": "short",
+   "39": "animals",
+   "40": "C"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe map below shows the changes that have taken place at a zoo in Australia between 1960 and now.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/dCd2MjZ/b22e62ac-a5c7-4575-8ec3-6ea8b39adfa4.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome people work harder than other.\nWhy is this? Is this a positive or negative habit?\nWrite at least 250 words."
+  }
+ }
+}

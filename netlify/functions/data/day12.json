@@ -1,0 +1,146 @@
+{
+ "_mock": "32",
+ "day": 12,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "B",
+   "2": "A",
+   "3": "C",
+   "4": "bus station",
+   "5": [
+    "450",
+    "£450"
+   ],
+   "6": "noisy",
+   "7": "Hills Avenue",
+   "8": "dining room",
+   "9": [
+    "modern",
+    "very modern"
+   ],
+   "10": "quiet",
+   "11": [
+    "Sunday",
+    "Sundays"
+   ],
+   "12": "1998",
+   "13": [
+    "100000",
+    "100,000",
+    "one hundred thousand",
+    "a hundred thousand"
+   ],
+   "14": "government",
+   "15": "research",
+   "16": [
+    "Conference Centre",
+    "Conference Center"
+   ],
+   "17": "Information Desk",
+   "18": "bookshop",
+   "19": [
+    "King's Library",
+    "Kings Library",
+    "King’s Library"
+   ],
+   "20": "stamp display",
+   "21": "B",
+   "22": "C",
+   "23": "A",
+   "24": "B",
+   "25": "A",
+   "26": [
+    "organisation",
+    "organization"
+   ],
+   "27": "definition",
+   "28": "aims",
+   "29": "Key Skills",
+   "30": "evidence",
+   "31": "proficiency",
+   "32": "learning",
+   "33": [
+    "social and economic",
+    "social economic"
+   ],
+   "34": "positive",
+   "35": "adults",
+   "36": "A",
+   "37": "A",
+   "38": "B",
+   "39": "C",
+   "40": "A"
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": "FALSE",
+   "2": "NOT GIVEN",
+   "3": "NOT GIVEN",
+   "4": "TRUE",
+   "5": "FALSE",
+   "6": "tram",
+   "7": "1954",
+   "8": "beach volleyball",
+   "9": "environment",
+   "10": "wealthy people",
+   "11": "Manly",
+   "12": "Bondi",
+   "13": "tiled roofs",
+   "14": "TRUE",
+   "15": "NOT GIVEN",
+   "16": "TRUE",
+   "17": "TRUE",
+   "18": "FALSE",
+   "19": "TRUE",
+   "20": "extinction",
+   "21": "drugs",
+   "22": "pioneers",
+   "23": "Sir Joseph Banks",
+   "24": "underground vaults",
+   "25": "A",
+   "26": "B",
+   "27": "C",
+   "28": "C",
+   "29": "B",
+   "30": "A",
+   "31": "B",
+   "32": "C",
+   "33": [
+    "20",
+    "twenty"
+   ],
+   "34": "foam",
+   "35": [
+    "waste water",
+    "wastewater"
+   ],
+   "36": "harmful",
+   "37": "biodegrade",
+   "38": "droplets",
+   "39": "lamination and packing",
+   "40": "grape growers"
+  },
+  "multi": [
+   [
+    25,
+    26
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe charts show the sales of new cars in Australia in 1994, 2004 and 2014.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/e71e928098609063"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nThe tendency for human beings to copy one another is shown in the popularity of fashion in clothes and consumer goods.\nDo you agree or disagree?\nWrite at least 250 words."
+  }
+ }
+}

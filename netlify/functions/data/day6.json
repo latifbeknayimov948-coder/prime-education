@@ -1,0 +1,152 @@
+{
+ "_mock": "39",
+ "day": 6,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": [
+    "Lower Green Street",
+    "Lower Greene Street",
+    "Lower Green St",
+    "Lower Greene St"
+   ],
+   "2": "01778 552387",
+   "3": [
+    "field",
+    "a field"
+   ],
+   "4": [
+    "van",
+    "a van"
+   ],
+   "5": [
+    "Flyer 2000",
+    "a Flyer 2000"
+   ],
+   "6": "blue",
+   "7": [
+    "flat tyre",
+    "flat tire"
+   ],
+   "8": [
+    "8 days",
+    "eight days"
+   ],
+   "9": "Hill Farm Estate",
+   "10": "local",
+   "11": "fisherman",
+   "12": [
+    "six months",
+    "6 months"
+   ],
+   "13": "captain",
+   "14": "education",
+   "15": [
+    "interpreter",
+    "an interpreter"
+   ],
+   "16": "sister cities",
+   "17": "Festival",
+   "18": "I",
+   "19": "B",
+   "20": "E",
+   "21": "A",
+   "22": "B",
+   "23": "B",
+   "24": "D",
+   "25": "G",
+   "26": "C",
+   "27": "E",
+   "28": "progress reviews",
+   "29": [
+    "critical reflection",
+    "reflection"
+   ],
+   "30": "exhibition",
+   "31": "physical",
+   "32": "instincts",
+   "33": "relief",
+   "34": [
+    "social bonds",
+    "bonds"
+   ],
+   "35": "power",
+   "36": "negative",
+   "37": "release",
+   "38": "hormones",
+   "39": "immune system",
+   "40": "bad dreams"
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": "C",
+   "2": "D",
+   "3": "C",
+   "4": "A",
+   "5": "E",
+   "6": [
+    "clerk",
+    "a clerk"
+   ],
+   "7": "front lobby",
+   "8": "gallery",
+   "9": "stockroom",
+   "10": "customers",
+   "11": "C",
+   "12": "B",
+   "13": "C",
+   "14": "H",
+   "15": "J",
+   "16": "I",
+   "17": "K",
+   "18": "G",
+   "19": "NOT GIVEN",
+   "20": "TRUE",
+   "21": "TRUE",
+   "22": "FALSE",
+   "23": "FALSE",
+   "24": [
+    "in the 1960s",
+    "1960s"
+   ],
+   "25": "Tanzania",
+   "26": "close observation",
+   "27": "cultural",
+   "28": "B",
+   "29": "A",
+   "30": "C",
+   "31": "D",
+   "32": "B",
+   "33": "liquid",
+   "34": "Disneyland",
+   "35": "rigorous experimentation",
+   "36": "grammar school",
+   "37": "B",
+   "38": "D",
+   "39": "E",
+   "40": "C"
+  },
+  "multi": [
+   [
+    37,
+    38,
+    39
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe bar chart below shows the sales of five types of items in four different seasons in a US department store in 2011.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "/mock/assets/879d42f43f8049a7.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nNowadays, some parents put a lot of pressure on children to succeed.\nWhat are the reasons for doing this?\nDo you think it is a positive or negative development?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

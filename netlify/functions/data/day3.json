@@ -1,0 +1,159 @@
+{
+ "_mock": "42",
+ "day": 3,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "743002",
+   "2": "international",
+   "3": [
+    "6.45 am to 6.15 pm",
+    "06.45 am to 6.15 pm",
+    "6.45 to 6.15",
+    "6.45 to 18.15",
+    "06.45 to 18.15"
+   ],
+   "4": [
+    "30",
+    "thirty"
+   ],
+   "5": "Echo",
+   "6": "credit card",
+   "7": [
+    "7 days",
+    "seven days",
+    "1 week",
+    "one week",
+    "a week"
+   ],
+   "8": [
+    "1000",
+    "1,000",
+    "one thousand",
+    "a thousand"
+   ],
+   "9": [
+    "luggage",
+    "his luggage",
+    "the luggage"
+   ],
+   "10": "pavement",
+   "11": "A",
+   "12": "C",
+   "13": "B",
+   "14": "C",
+   "15": "A",
+   "16": "F",
+   "17": "A",
+   "18": "G",
+   "19": "E",
+   "20": "D",
+   "21": "B",
+   "22": "D",
+   "23": "A",
+   "24": "E",
+   "25": "F",
+   "26": "H",
+   "27": "C",
+   "28": "D",
+   "29": "B",
+   "30": "A",
+   "31": "beach erosion",
+   "32": [
+    "camera",
+    "fixed camera"
+   ],
+   "33": "storm",
+   "34": "continent",
+   "35": "geology",
+   "36": [
+    "rounded",
+    "round"
+   ],
+   "37": "spoon",
+   "38": "permanent marker",
+   "39": [
+    "newspaper",
+    "layers of newspaper"
+   ],
+   "40": [
+    "label",
+    "identification label"
+   ]
+  },
+  "multi": [
+   [
+    21,
+    22
+   ],
+   [
+    23,
+    24
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "v",
+   "2": "i",
+   "3": "vi",
+   "4": "x",
+   "5": "ix",
+   "6": "iv",
+   "7": "ii",
+   "8": "TRUE",
+   "9": "TRUE",
+   "10": "NOT GIVEN",
+   "11": "C",
+   "12": "D",
+   "13": "E",
+   "14": "x",
+   "15": "vi",
+   "16": "v",
+   "17": "ii",
+   "18": "iv",
+   "19": "viii",
+   "20": "iii",
+   "21": "D",
+   "22": "A",
+   "23": "C",
+   "24": "newspapers",
+   "25": "appearance",
+   "26": "audience",
+   "27": "F",
+   "28": "A",
+   "29": "B",
+   "30": "H",
+   "31": "D",
+   "32": "NO",
+   "33": "NOT GIVEN",
+   "34": "YES",
+   "35": "YES",
+   "36": "YES",
+   "37": "marketing managers",
+   "38": "information needs",
+   "39": "internal records",
+   "40": "analysis unit"
+  },
+  "multi": [
+   [
+    11,
+    12,
+    13
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe chart shows the percentage of household expenditure on goods and services in a country from 1995 to 2005.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/eeb1814e3d628c91"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome students choose to work or travel after leaving school and before going to university. Many people, however, say that work experience is more useful in adult life than travelling.\nTo what extent do you agree or disagree?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

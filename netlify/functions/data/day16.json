@@ -1,0 +1,123 @@
+{
+ "_mock": "28",
+ "day": 16,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": [
+    "05443CHI771",
+    "05443 CHI 771"
+   ],
+   "2": "Market",
+   "3": [
+    "018 669 925",
+    "018669925"
+   ],
+   "4": "storm",
+   "5": "glasses",
+   "6": "carpet",
+   "7": "curtain",
+   "8": "garage",
+   "9": "Honeywell",
+   "10": "fence",
+   "11": "A",
+   "12": "B",
+   "13": "B",
+   "14": "C",
+   "15": "C",
+   "16": "B",
+   "17": "D",
+   "18": "A",
+   "19": "B",
+   "20": "A",
+   "21": "B",
+   "22": "A",
+   "23": "B",
+   "24": "C",
+   "25": "A",
+   "26": "B",
+   "27": "B",
+   "28": "F",
+   "29": "C",
+   "30": "D",
+   "31": "mud",
+   "32": "steep",
+   "33": "failure",
+   "34": "tent",
+   "35": "sailor",
+   "36": "police",
+   "37": "flour",
+   "38": "buckets",
+   "39": "adventure",
+   "40": "newspapers"
+  },
+  "multi": [
+   [
+    11,
+    12
+   ],
+   [
+    13,
+    14
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "FALSE",
+   "2": "TRUE",
+   "3": "NOT GIVEN",
+   "4": "TRUE",
+   "5": "FALSE",
+   "6": "FALSE",
+   "7": "WATERPROOF CLOTH",
+   "8": "WASTE STRIPS",
+   "9": "RIGID",
+   "10": "STABILISE",
+   "11": "STEAM ENGINES",
+   "12": "FIRST PNEUMATIC TYRE",
+   "13": "MASS PRODUCTION",
+   "14": "C",
+   "15": "G",
+   "16": "D",
+   "17": "A",
+   "18": "B",
+   "19": "C",
+   "20": "B",
+   "21": "F",
+   "22": "A",
+   "23": "E",
+   "24": "reefs",
+   "25": "parasites",
+   "26": "prey",
+   "27": "C",
+   "28": "A",
+   "29": "D",
+   "30": "C",
+   "31": "C",
+   "32": "G",
+   "33": "B",
+   "34": "F",
+   "35": "C",
+   "36": "E",
+   "37": "NOT GIVEN",
+   "38": "NO",
+   "39": "YES",
+   "40": "YES"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe graph and chart below provide information about migration to the UK. The graph shows how long immigrants who arrived between 2000 and 2008 intended to stay in the UK, while the pie chart shows the reasons for migration in 2008.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/hFM2T9DM/a167bb98-91c9-4618-bc2b-ae0964d9acb4.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nIn many parts of the world, some famous people are considered role models, and they have an increasing influence on young people.\nIs this a positive or negative development?\nWrite at least 250 words."
+  }
+ }
+}

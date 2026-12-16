@@ -1,0 +1,111 @@
+{
+ "_mock": "35",
+ "day": 9,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "0491570156",
+   "2": "post",
+   "3": "bed",
+   "4": "39",
+   "5": "kitchen",
+   "6": "heater",
+   "7": "microwave",
+   "8": "airport",
+   "9": "49",
+   "10": "Australia",
+   "11": "A",
+   "12": "B",
+   "13": "B",
+   "14": "C",
+   "15": "A",
+   "16": "A",
+   "17": "D",
+   "18": "B",
+   "19": "F",
+   "20": "A",
+   "21": "B",
+   "22": "C",
+   "23": "D",
+   "24": "A",
+   "25": "G",
+   "26": "E",
+   "27": "C",
+   "28": "F",
+   "29": "B",
+   "30": "D",
+   "31": "foundation",
+   "32": "sand",
+   "33": "clay",
+   "34": "convenient",
+   "35": "training",
+   "36": [
+    "labour",
+    "labor"
+   ],
+   "37": "roof",
+   "38": "insects",
+   "39": "strength",
+   "40": "fire"
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": "FALSE",
+   "2": "TRUE",
+   "3": "FALSE",
+   "4": "TRUE",
+   "5": "FALSE",
+   "6": "NOT GIVEN",
+   "7": "Roman army",
+   "8": "gardens",
+   "9": "floors",
+   "10": "wall",
+   "11": "93",
+   "12": "gold ring",
+   "13": "modern museum",
+   "14": "vii",
+   "15": "iii",
+   "16": "vi",
+   "17": "i",
+   "18": "iv",
+   "19": "ii",
+   "20": "C",
+   "21": "B",
+   "22": "A",
+   "23": "B",
+   "24": "threatened",
+   "25": "scouts",
+   "26": "leaders",
+   "27": "F",
+   "28": "A",
+   "29": "C",
+   "30": "B",
+   "31": "E",
+   "32": "G",
+   "33": "F",
+   "34": "TRUE",
+   "35": "NOT GIVEN",
+   "36": "FALSE",
+   "37": "TRUE",
+   "38": "C",
+   "39": "A",
+   "40": "D"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe first graph gives the number of passengers travelling by train in Sydney. The second graph provides information on the percentage of trains running on time.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "/mock/assets/d49238336a406a38.png"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome people say that when deciding how taxes should be spent, governments should prioritise health care. Other people believe that there are more important priorities for taxpayers' money.\nDiscuss both these views and give your own opinion.\nGive reasons for your answer and include relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

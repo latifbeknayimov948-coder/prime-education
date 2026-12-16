@@ -1,0 +1,144 @@
+{
+ "_mock": "41",
+ "day": 4,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "B",
+   "2": "A",
+   "3": "C",
+   "4": "bus station",
+   "5": [
+    "450",
+    "£450"
+   ],
+   "6": "noisy",
+   "7": "Hills Avenue",
+   "8": "dining room",
+   "9": [
+    "modern",
+    "very modern"
+   ],
+   "10": "quiet",
+   "11": [
+    "Sunday",
+    "Sundays"
+   ],
+   "12": "1998",
+   "13": [
+    "100000",
+    "100,000",
+    "one hundred thousand",
+    "a hundred thousand"
+   ],
+   "14": "government",
+   "15": "research",
+   "16": [
+    "Conference Centre",
+    "Conference Center"
+   ],
+   "17": "Information Desk",
+   "18": "bookshop",
+   "19": [
+    "King's Library",
+    "Kings Library",
+    "King’s Library"
+   ],
+   "20": "stamp display",
+   "21": "B",
+   "22": "C",
+   "23": "A",
+   "24": "B",
+   "25": "A",
+   "26": [
+    "organisation",
+    "organization"
+   ],
+   "27": "definition",
+   "28": "aims",
+   "29": "Key Skills",
+   "30": "evidence",
+   "31": "proficiency",
+   "32": "learning",
+   "33": [
+    "social and economic",
+    "social economic"
+   ],
+   "34": "positive",
+   "35": "adults",
+   "36": "A",
+   "37": "A",
+   "38": "B",
+   "39": "C",
+   "40": "A"
+  },
+  "multi": []
+ },
+ "reading": {
+  "key": {
+   "1": "timetable",
+   "2": "surface",
+   "3": "accommodation",
+   "4": "restaurant",
+   "5": "region",
+   "6": "numbers",
+   "7": "TRUE",
+   "8": "TRUE",
+   "9": "NOT GIVEN",
+   "10": "FALSE",
+   "11": "NOT GIVEN",
+   "12": "FALSE",
+   "13": "NOT GIVEN",
+   "14": "E",
+   "15": "I",
+   "16": "A",
+   "17": "G",
+   "18": "C",
+   "19": "F",
+   "20": "A",
+   "21": "E",
+   "22": "A",
+   "23": "B",
+   "24": "sheltered",
+   "25": "penguins",
+   "26": "permit",
+   "27": "v",
+   "28": "iv",
+   "29": "vii",
+   "30": "ii",
+   "31": "viii",
+   "32": "vi",
+   "33": "iii",
+   "34": "B",
+   "35": "A",
+   "36": "C",
+   "37": "B",
+   "38": "food",
+   "39": "children",
+   "40": "edible"
+  },
+  "multi": [
+   [
+    20,
+    21
+   ],
+   [
+    22,
+    23
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe chart shows the percentage of household expenditure on goods and services in a country from 1995 to 2005.\nSummarise the information by selecting and reporting the main features and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/eeb1814e3d628c91"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome students choose to work or travel after leaving school and before going to university. Many people, however, say that work experience is more useful in adult life than travelling.\nTo what extent do you agree or disagree?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  }
+ }
+}

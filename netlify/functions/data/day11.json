@@ -1,0 +1,129 @@
+{
+ "_mock": "33",
+ "day": 11,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "diving",
+   "2": "jungle",
+   "3": "dance",
+   "4": [
+    "1450",
+    "1,450"
+   ],
+   "5": "birds",
+   "6": "dinner",
+   "7": "electronics",
+   "8": "Japan",
+   "9": [
+    "costume",
+    "costumes"
+   ],
+   "10": "fish",
+   "11": "A",
+   "12": "D",
+   "13": "C",
+   "14": "D",
+   "15": "C",
+   "16": "E",
+   "17": "I",
+   "18": "F",
+   "19": "D",
+   "20": "B",
+   "21": "B",
+   "22": "C",
+   "23": "B",
+   "24": "C",
+   "25": "A",
+   "26": "H",
+   "27": "C",
+   "28": "E",
+   "29": "G",
+   "30": "D",
+   "31": "different",
+   "32": "meat",
+   "33": "tradition",
+   "34": "steam",
+   "35": "ice",
+   "36": "medicine",
+   "37": "tax",
+   "38": "insects",
+   "39": "competition",
+   "40": "healthy"
+  },
+  "multi": [
+   [
+    11,
+    12
+   ],
+   [
+    13,
+    14
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "white",
+   "2": "paper",
+   "3": "taxes",
+   "4": "gold",
+   "5": "foreign",
+   "6": "mummy",
+   "7": "caves",
+   "8": "TRUE",
+   "9": "NOT GIVEN",
+   "10": "FALSE",
+   "11": "FALSE",
+   "12": "TRUE",
+   "13": "FALSE",
+   "14": "D",
+   "15": "B",
+   "16": "E",
+   "17": "A",
+   "18": "C",
+   "19": "C",
+   "20": "E",
+   "21": "D",
+   "22": "A",
+   "23": "E",
+   "24": [
+    "vegetation",
+    "vegetable"
+   ],
+   "25": "human hunting",
+   "26": [
+    "North America",
+    "North American"
+   ],
+   "27": "C",
+   "28": "C",
+   "29": "A",
+   "30": "A",
+   "31": "NOT GIVEN",
+   "32": "YES",
+   "33": "NOT GIVEN",
+   "34": "NO",
+   "35": "NO",
+   "36": "YES",
+   "37": "E",
+   "38": "D",
+   "39": "A",
+   "40": "G"
+  },
+  "multi": []
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe charts below give information about the age of visitors from the UK to Spain in 1983 and in 2003.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/e8a592926d6993d2"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nSome people believe that it is better to live and work in a vertical city with multiple tall buildings, as compared to a horizontal city with fewer tall buildings. Discuss both views and give your own opinion.\nWrite at least 250 words."
+  }
+ }
+}

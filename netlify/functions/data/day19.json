@@ -1,0 +1,125 @@
+{
+ "_mock": "25",
+ "day": 19,
+ "limits": {
+  "listening": 1800,
+  "reading": 3600,
+  "writing": 3600
+ },
+ "listening": {
+  "key": {
+   "1": "warehouse",
+   "2": "Hitcher",
+   "3": "supermarket",
+   "4": "bakery",
+   "5": "ARW204",
+   "6": "advertisements",
+   "7": "newspaper",
+   "8": "agency",
+   "9": "tutors",
+   "10": "feedback",
+   "11": "A",
+   "12": "B",
+   "13": "C",
+   "14": "A",
+   "15": "B",
+   "16": "C",
+   "17": "B",
+   "18": "E",
+   "19": "H",
+   "20": "G",
+   "21": "A",
+   "22": "B",
+   "23": "A",
+   "24": "C",
+   "25": "B",
+   "26": "C",
+   "27": "B",
+   "28": "E",
+   "29": "A",
+   "30": "D",
+   "31": "transportation",
+   "32": "clean",
+   "33": "information",
+   "34": "residents",
+   "35": "bonus",
+   "36": "visitors",
+   "37": "communication",
+   "38": "sleep",
+   "39": "plastic",
+   "40": "planning"
+  },
+  "multi": [
+   [
+    27,
+    28
+   ],
+   [
+    29,
+    30
+   ]
+  ]
+ },
+ "reading": {
+  "key": {
+   "1": "farming",
+   "2": "wives and daughters",
+   "3": "Thomas High",
+   "4": "wooden",
+   "5": "NOT GIVEN",
+   "6": "TRUE",
+   "7": "FALSE",
+   "8": "TRUE",
+   "9": "cord",
+   "10": "wheel",
+   "11": "spindles",
+   "12": "bars",
+   "13": "pressing wire",
+   "14": "D",
+   "15": "B",
+   "16": "G",
+   "17": "C",
+   "18": "symptoms",
+   "19": "brain",
+   "20": "morale",
+   "21": "infection",
+   "22": "tension",
+   "23": "nocebo",
+   "24": [
+    "colour",
+    "color"
+   ],
+   "25": "C",
+   "26": "D",
+   "27": "C",
+   "28": "B",
+   "29": "A",
+   "30": "B",
+   "31": "D",
+   "32": "D",
+   "33": "C",
+   "34": "F",
+   "35": "A",
+   "36": "G",
+   "37": "NO",
+   "38": "NOT GIVEN",
+   "39": "YES",
+   "40": "NOT GIVEN"
+  },
+  "multi": [
+   [
+    25,
+    26
+   ]
+  ]
+ },
+ "writing": {
+  "task1": {
+   "text": "Writing Task 1\nWRITING TASK 1\nYou should spend about 20 minutes on this task.\nThe graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words.",
+   "image": "https://i.ibb.co/LdVGrsfx/photo-2026-10-02-18-40-49.jpg"
+  },
+  "task2": {
+   "text": "Writing Task 2\nWRITING TASK 2\nYou should spend about 40 minutes on this task.\nThe best way to provide road safety is to introduce more serious punishments for drivers.\nTo what extent do you agree or disagree?\nWrite at least 250 words."
+  }
+ }
+}
